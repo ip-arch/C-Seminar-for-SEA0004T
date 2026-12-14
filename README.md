@@ -186,3 +186,10 @@ Timer1 は `sea_pwm` と `sea_servo` で共用するため、同じプログラ�
 
 - ピン割り当ては Elecrow 公式マニュアルとサンプルコードに基づいています。
 - 小数は使わず、整数 (10 倍や 100 倍した値) で扱っています。
+
+## ライセンス (License)
+
+このリポジトリで公開しているPDF資料は、[CC BY-NC-SA 4.0（クリエイティブ・コモンズ 表示 - 非営利 - 継承 4.0 国際）](https://creativecommons.org) の下で提供されています。
+
+© 2026 Naohiko Shimizu <nshimizu@ip-arch.jp>
+
